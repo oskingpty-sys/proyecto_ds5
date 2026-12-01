@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog:Cómo se generan las cuotas de las apuestas</title>
+<link rel="icon" type="image/png" href="img/modotech.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="progreso" aria-hidden="true"></div>
+<header class="nav">
+  <strong><a href="/">
+  <img src="img/modotech.png" alt="Modo Tech" width="100">
+</a></strong>
+  <nav>
+    <a href="index.html">← Volver al inicio</a>
+    <a href="index.html#simulador">Simulador</a>
+  </nav>
+  <a class="btn" href="index.html">🏠 Ir al index</a>
+</header>
+
+<section class="blog-hero wrap">
+  <p class="tag">Blog</p>
+  <h1>¿Cómo se generan las <span>cuotas</span> de una apuesta?</h1>
+  <p>Desde la probabilidad hasta el margen de la casa: todo lo que necesitas saber para entender qué hay detrás de cada número.</p>
+</section>
+
+<div class="wrap blog-layout">
+  <aside class="toc">
+    <h3>Contenido</h3>
+    <a href="#s1">1. ¿Qué es una cuota?</a>
+    <a href="#s2">2. Tipos de cuotas</a>
+    <a href="#s3">3. Cuota y probabilidad</a>
+    <a href="#s4">4. Cómo se crean</a>
+    <a href="#s5">5. El margen (overround)</a>
+    <a href="#s6">6. Movimiento de líneas</a>
+    <a href="#s7">7. Valor esperado</a>
+    <a href="#s8">8. Conversor</a>
+    <a href="#s9">9. Juego responsable</a>
+  </aside>
+
+  <article class="post">
+    <section id="s1" class="reveal">
+      <h2>1. ¿Qué es una cuota?</h2>
+      <p>La cuota es el número que indica cuánto se paga por cada unidad apostada si el resultado se cumple. También es una forma de expresar la probabilidad que el mercado asigna a un evento. Una cuota alta significa un resultado considerado poco probable; una cuota baja, uno muy probable.</p>
+    </section>
+
+    <section id="s2" class="reveal">
+      <h2>2. Tipos de cuotas</h2>
+      <div class="grid3">
+        <div class="card"><h3>Decimal</h3><p>Usada en Europa y Latinoamérica. Ej.: 2.50. Pago total = apuesta × cuota.</p></div>
+        <div class="card"><h3>Fraccionaria</h3><p>Típica del Reino Unido. Ej.: 3/2. Indica la ganancia neta sobre lo apostado.</p></div>
+        <div class="card"><h3>Americana</h3><p>Usada en EE. UU. Ej.: +150 o −200. Indica ganancia por 100 o lo que hay que apostar para ganar 100.</p></div>
+      </div>
+    </section>
+
+    <section id="s3" class="reveal">
+      <h2>3. Cuota y probabilidad</h2>
+      <p>La relación básica es:</p>
+      <p class="formula">Probabilidad implícita = 1 / cuota decimal</p>
+      <p>Por ejemplo, una cuota de 2.00 implica 50 %; una de 4.00 implica 25 %. Al revés, si estimas que un equipo tiene 40 % de ganar, la cuota «justa» sería 1 / 0.40 = 2.50.</p>
+    </section>
+
+    <section id="s4" class="reveal">
+      <h2>4. Cómo se crean las cuotas</h2>
+      <ol class="lista">
+        <li><b>Recolección de datos:</b> resultados históricos, estadísticas avanzadas, lesiones, localía, clima, calendario y motivación.</li>
+        <li><b>Modelos:</b> regresiones, simulaciones y aprendizaje automático estiman la probabilidad de cada resultado.</li>
+        <li><b>Criterio de traders:</b> especialistas revisan el modelo y lo ajustan con información que los datos no capturan.</li>
+        <li><b>Referencias del mercado:</b> se comparan con otras casas y con mercados de gran liquidez.</li>
+        <li><b>Aplicación del margen:</b> se reducen las cuotas justas para garantizar rentabilidad a la casa.</li>
+        <li><b>Publicación y gestión del riesgo:</b> se fijan límites de apuesta y se vigila el flujo de dinero.</li>
+      </ol>
+    </section>
+
+    <section id="s5" class="reveal">
+      <h2>5. El margen de la casa (overround)</h2>
+      <p>Si las tres cuotas justas de un partido son 2.00 (local), 4.00 (empate) y 4.00 (visitante), las probabilidades suman 50 % + 25 % + 25 % = 100 %. La casa publica cuotas menores, por ejemplo 1.90, 3.70 y 3.70, y las probabilidades implícitas suman cerca de 106 %. Ese 6 % extra es el margen.</p>
+      <p class="formula">Margen = (Σ 1/cuota) − 1</p>
+      <p>Cuanto menor es el margen, más «justa» es la casa. Los mercados populares suelen tener márgenes más bajos que los mercados exóticos.</p>
+    </section>
+
+    <section id="s6" class="reveal">
+      <h2>6. Por qué cambian las cuotas</h2>
+      <ul class="lista">
+        <li><b>Flujo de dinero:</b> si se apuesta mucho a un resultado, su cuota baja y la de los demás sube.</li>
+        <li><b>Noticias:</b> lesiones, alineaciones, clima o cambios de entrenador.</li>
+        <li><b>Apostadores informados:</b> las apuestas de perfiles expertos mueven la línea más que las de público casual.</li>
+        <li><b>Evolución del evento:</b> en las apuestas en vivo las cuotas se recalculan en segundos con cada jugada.</li>
+      </ul>
+    </section>
+
+    <section id="s7" class="reveal">
+      <h2>7. Valor esperado</h2>
+      <p>Una apuesta tiene «valor» cuando la probabilidad real es mayor que la implícita en la cuota. El valor esperado por unidad apostada es:</p>
+      <p class="formula">EV = (p × cuota) − 1</p>
+      <p>Con p = 55 % y cuota 2.00, EV = 0.10 (+10 %). Con el margen de la casa, la mayoría de las apuestas tiene EV negativo a largo plazo, por eso la casa gana en promedio.</p>
+    </section>
+
+    <section id="s8" class="reveal">
+      <h2>8. Conversor interactivo</h2>
+      <div class="conv">
+        <label>Cuota decimal
+          <input type="number" id="dec" min="1.01" step="0.01" value="2.50">
+        </label>
+        <div class="conv-out" id="convOut"></div>
+      </div>
+    </section>
+
+    <section id="s9" class="reveal aviso">
+      <h2>9. Juego responsable</h2>
+      <p>Apostar implica riesgo de pérdida económica y puede generar adicción. Apuesta solo si eres mayor de edad, nunca con dinero que necesites, fija límites y busca ayuda profesional si el juego deja de ser un entretenimiento. Este contenido es únicamente educativo.</p>
+    </section>
+
+    <a class="btn volver" href="index.html">← Volver al index</a>
+  </article>
+</div>
+
+<footer>© 2026 Modo Tech. Todos los derechos reservados.</footer>
+<script src="blog.js"></script>
+</body>
+</html>

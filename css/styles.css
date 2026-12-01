@@ -1,0 +1,674 @@
+/* ==============================
+   ESTILOS GENERALES
+   CSS sencillo para principiantes
+   ============================== */
+
+/* Quitamos los espacios que agrega el navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Desplazamiento suave al usar los enlaces del menu */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos principales de toda la pagina */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* Enlaces */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ==============================
+   MENU DE NAVEGACION
+   ============================== */
+
+.nav {
+    background-color: #111c32;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav nav a:hover {
+    color: #22d3ee;
+}
+
+/* Botones */
+button,
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, #22d3ee, #a78bfa);
+    color: #0f172a;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* ==============================
+   PORTADA PRINCIPAL
+   ============================== */
+
+.hero {
+    min-height: 70vh;
+    padding: 50px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.hero-txt {
+    flex: 1;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+h1 span {
+    color: #22d3ee;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.ball {
+    font-size: 130px;
+    animation: flotar 3s infinite ease-in-out;
+}
+
+/* Movimiento de la figura de la portada */
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   SECCIONES Y CONTENEDORES
+   ============================== */
+
+.wrap {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sub {
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+/* Tarjetas: se acomodan una al lado de otra */
+.grid3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 3px solid #22d3ee;
+    flex: 1 1 240px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ==============================
+   PROCESO PASO A PASO
+   ============================== */
+
+.steps {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.steps li {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    flex: 1 1 40%;
+}
+
+.steps b {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #22d3ee;
+    color: #0f172a;
+    border-radius: 50%;
+}
+
+/* ==============================
+   TARJETAS: COMO SE GENERAN LAS CUOTAS
+   ============================== */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.info-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-top: 4px solid #22d3ee;
+    border-radius: 15px;
+    padding: 24px;
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info-card h3 {
+    color: #22d3ee;
+    font-size: 20px;
+    line-height: 1.35;
+}
+
+.info-card p {
+    margin-bottom: 4px;
+}
+
+.info-card ul {
+    padding-left: 20px;
+}
+
+.info-card li {
+    margin-bottom: 10px;
+}
+
+.info-icon {
+    font-size: 34px;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.2s;
+}
+
+/* ==============================
+   SIMULADOR
+   ============================== */
+
+.sim {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.controls,
+.results {
+    flex: 1 1 300px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #22d3ee;
+}
+
+/* Resultados que crea JavaScript */
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.bar {
+    height: 10px;
+    background-color: #334155;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.bar i {
+    display: block;
+    height: 100%;
+    background: linear-gradient(to right, #22d3ee, #a78bfa);
+    transition: width 0.35s ease;
+}
+
+.tot {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #475569;
+}
+
+/* ==============================
+   SECCION MULTIMEDIA
+   ============================== */
+
+.media {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+figure {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    flex: 1 1 300px;
+    margin: 0 auto;
+}
+
+#multimedia iframe {
+    display: block;
+    max-width: 100%;
+}
+
+.audio-card h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #f8fafc;
+}
+
+audio {
+    width: 100%;
+    background-color: #000;
+    border-radius: 10px;
+}
+
+figcaption {
+    font-size: 14px;
+    opacity: 0.75;
+}
+
+/* ==============================
+   AVISOS Y PIE DE PAGINA
+   ============================== */
+
+.aviso {
+    background-color: #4b202b;
+    border-left: 4px solid #f87171;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.6;
+}
+
+/* ==============================
+   ANIMACIONES AL DESPLAZARSE
+   ============================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s, transform 0.7s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==============================
+   ESTILOS DEL BLOG
+   ============================== */
+
+#progreso {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: linear-gradient(to right, #22d3ee, #a78bfa);
+    z-index: 20;
+}
+
+.blog-hero {
+    padding-bottom: 15px;
+}
+
+.tag {
+    color: #22d3ee;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* El contenido del blog y el menu lateral */
+.blog-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.toc {
+    width: 240px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 80px;
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.toc a {
+    opacity: 0.8;
+}
+
+.toc a:hover {
+    color: #22d3ee;
+    opacity: 1;
+}
+
+.post {
+    flex: 1;
+    min-width: 0;
+}
+
+.post section {
+    margin-bottom: 40px;
+}
+
+.post p,
+.post li {
+    margin-bottom: 12px;
+}
+
+.formula {
+    background-color: #1e293b;
+    border-left: 4px solid #22d3ee;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 17px;
+}
+
+.lista {
+    padding-left: 22px;
+}
+
+/* Conversor del blog */
+.conv {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.conv input {
+    display: block;
+    width: 160px;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-size: 16px;
+}
+
+.conv-out {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.post .aviso {
+    padding: 20px;
+}
+
+.volver {
+    margin-top: 15px;
+}
+
+/* ==============================
+   ADAPTACION A TABLET Y CELULAR
+   ============================== */
+
+/* Pantallas medianas */
+@media (max-width: 800px) {
+    .nav nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .blog-layout {
+        flex-direction: column;
+    }
+
+    .toc {
+        width: 100%;
+        position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .toc h3 {
+        width: 100%;
+    }
+
+    .steps li {
+        flex-basis: 100%;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Celulares */
+@media (max-width: 500px) {
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 45px 5%;
+    }
+
+    .ball {
+        font-size: 90px;
+    }
+
+    .wrap {
+        padding: 30px 0;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        min-height: auto;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .nav nav {
+        gap: 10px;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+}
+
+/* Respeta la configuracion de reducir movimiento del dispositivo */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* ==============================
+   TARJETAS: COMO LA COMPUTADORA
+   CALCULA LAS CUOTAS
+   ============================== */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.info-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-top: 3px solid #22d3ee;
+    border-radius: 15px;
+    padding: 22px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    color: #22d3ee;
+    font-size: 19px;
+}
+
+.info-card p {
+    color: #cbd5e1;
+}
+
+.info-card ul {
+    padding-left: 20px;
+    color: #cbd5e1;
+}
+
+.info-card li {
+    margin-bottom: 7px;
+}
+
+.info-icon {
+    font-size: 35px;
+}
+
+.info-highlight {
+    border-top-color: #a78bfa;
+}
+
+.info-highlight h3 {
+    color: #a78bfa;
+}
+
+@media (max-width: 500px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        min-height: auto;
+    }
+}
+
